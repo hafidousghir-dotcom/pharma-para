@@ -182,7 +182,7 @@ footer{border-top:1px solid var(--bd);background:var(--sf);padding:26px 0 80px;m
 
 <section id="shots" style="display:none"><div class="c">
   <div class="sh"><h2 data-k="sT">Aperçu de l’interface</h2></div>
-  <div class="grid3" id="shotGrid"></div>
+  <div id="shotGrid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px"></div>
 </div></section>
 
 <section id="tarifs"><div class="c">
@@ -262,7 +262,7 @@ const CONFIG={
   version:'1.0.0',
   sha256:'',            // optionnel
   offerEnd:'2026-12-31',// fin de l'offre (inclus). Passé cette date, le bandeau disparaît.
-  shots:[]              // ex: [['screen-vente.png','Comptoir de vente'],['screen-stock.png','Stock & import CSV']]
+  shots:[['screen-vente.jpg','Comptoir de vente'],['screen-stock.jpg','Stock, lots & péremptions'],['screen-tableau.jpg','Tableau de bord & performance par employé'],['screen-cloture.jpg','Clôture Z']]
 };
 
 const AR={
